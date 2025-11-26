@@ -8,11 +8,18 @@
     */
 
     //ENTRADA
-
+    const raio = Number(prompt("Qual que é o raio do circulo?"))
 
     //PROCESSAMENTO
+    function area(n) {
+        return( (n**2) * 3.14)
+    }
+    function perimetro(a) {
+        return( 2 * 3.14 * a)
+    }
 
 
     //SAÍDA
+    alert(`Area: ${area(raio).toFixed(2)} \nPerimetro: ${perimetro(raio).toFixed(2)}`)
 
 </script>

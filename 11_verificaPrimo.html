@@ -5,11 +5,29 @@
     */
 
     //ENTRADA
-
+    const numero = Number(prompt("Insira um número"))
 
     //PROCESSAMENTO
+    function validarPrimos(n) {
+        let x = 0;
 
+        for (let primo = 1; primo <= numero; primo++) {
+            if (numero % primo == 0) {
+                x++
+            }
+        }
+        if (x >= 3) {
+            return(alert("Não é um numero Primo!"))
+        }
+        else if (x == 2) {
+            return(alert("O número é primo"))
+        }
+        else {
+            return(alert(`${numero} é um numero Primo!`));
+        }
+    }
 
     //SAÍDA
+    validarPrimos(numero)
 
 </script>

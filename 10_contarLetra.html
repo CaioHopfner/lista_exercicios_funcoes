@@ -6,11 +6,22 @@
     */
 
     //ENTRADA
-
+    const palavra = prompt("Insira uma palavra").toLowerCase()
+    const letra = prompt("Insira uma letra").toLowerCase()
 
     //PROCESSAMENTO
-
+    function contarLetra(a) {
+        let array = Array.from(palavra)
+        let n = 0
+        for(let i of array) {
+            if(i === letra) {
+                n++
+            }
+        }
+        return(n)
+    }
 
     //SAÍDA
+    alert(`O número de vezes que a letra ${letra} é repetida é: ${contarLetra(letra)}`)
 
 </script>

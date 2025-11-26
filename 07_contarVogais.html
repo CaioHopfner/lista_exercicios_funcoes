@@ -7,11 +7,21 @@
     */
 
     //ENTRADA
-
+    const string = prompt("Insira uma palavra").toLowerCase()
 
     //PROCESSAMENTO
-
-
+    function numeroVogais(n) {
+        let arrayString = Array.from(n)
+        const vogais = ["a", "e", "i", "o", "u"]
+        let contador = 0
+        for(let i of arrayString) {
+            if(vogais.includes(i)) {
+                contador++
+            }
+        }
+        return(contador)
+    }
     //SAÍDA
+    alert(numeroVogais(string))
 
 </script>

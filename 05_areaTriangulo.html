@@ -6,11 +6,16 @@
     */
 
     //ENTRADA
-
+    const base = Number(prompt("Qual que é a medida da base do Triângulo?"))
+    const altura = Number(prompt("Qual é a altura do triângulo?"))
 
     //PROCESSAMENTO
+    function areaTriangulo(a, b) {
+        return((a * b) / 2)
+    }
 
 
     //SAÍDA
+    alert(`A área do seu triângulo é: ${areaTriangulo(base, altura).toFixed(1)}`)
 
 </script>
